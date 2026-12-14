@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">悬浮电源</string>
+    <string name="subtitle">电源键坏了也能锁屏、重启（不含关机）</string>
+    <string name="status_placeholder">正在检测权限状态…</string>
+
+    <string name="section_setup">一、授予权限</string>
+    <string name="section_run">二、启动悬浮球</string>
+    <string name="section_test">三、先在这里试一下</string>
+    <string name="section_device_owner">进阶：一键重启（设备所有者）</string>
+
+    <string name="btn_overlay">① 悬浮窗权限</string>
+    <string name="btn_accessibility">② 无障碍服务（必需·锁屏与电源菜单）</string>
+    <string name="btn_admin">③ 设备管理员（备用锁屏，可选）</string>
+    <string name="btn_battery">④ 电池优化白名单（防被杀）</string>
+    <string name="btn_notif">⑤ 通知权限</string>
+    <string name="btn_start">启动悬浮球</string>
+    <string name="btn_stop">停止悬浮球</string>
+    <string name="btn_lock_test">测试：立即锁屏</string>
+    <string name="btn_power_menu_test">测试：弹出系统电源菜单</string>
+
+    <string name="device_owner_cmd">adb shell dpm set-device-owner com.peng.powerbubble/.PowerAdminReceiver</string>
+    <string name="device_owner_note">在电脑上执行（手机需开启 USB 调试、且系统里没有登录任何账号、只有一个用户）。设置成功后「重启」就是真正的一键完成；想撤销执行：adb shell dpm remove-active-admin com.peng.powerbubble/.PowerAdminReceiver</string>
+
+    <string name="row_lock">锁屏</string>
+    <string name="row_power_menu">电源菜单</string>
+    <string name="row_reboot">重启</string>
+    <string name="row_wake">唤醒屏幕</string>
+    <string name="row_settings">设置</string>
+    <string name="row_exit">退出</string>
+
+    <string name="bubble_desc">悬浮电源开关</string>
+    <string name="notif_channel">悬浮球常驻</string>
+    <string name="notif_title">悬浮电源运行中</string>
+    <string name="notif_text">点悬浮球可锁屏 / 重启</string>
+    <string name="action_lock">锁屏</string>
+
+    <string name="accessibility_label">悬浮电源·锁屏</string>
+    <string name="accessibility_desc">仅用于执行「锁屏」和「打开系统电源菜单」，不读取屏幕内容、不记录任何信息。</string>
+    <string name="admin_explain">当无障碍服务不可用时，用设备管理员执行锁屏。</string>
+
+</resources>

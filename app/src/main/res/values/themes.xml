@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 实际界面由 Compose MaterialTheme 绘制；这里只提供系统级窗口主题 -->
+    <style name="Theme.PowerBubble" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+</resources>
